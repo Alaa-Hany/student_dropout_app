@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Student Dropout Risk Analysis Dashboard
 
 ## مشروع تحليل مخاطر التسرب الدراسي بالذكاء الاصطناعي
@@ -99,3 +100,6 @@ streamlit run app.py
 ---
 
 Built with ❤️ using Python, Streamlit, XGBoost, and Plotly
+=======
+# student_dropout_app
+>>>>>>> 2b22501ebbeb82e1bd0607ef26a1655145776aca
